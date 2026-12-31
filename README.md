@@ -35,6 +35,7 @@ My solutions to LeetCode problems
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/vigneshj853/Leetcode-solutions/tree/master/0412-fizz-buzz) |
+| [2235-add-two-integers](https://github.com/vigneshj853/Leetcode-solutions/tree/master/2235-add-two-integers) |
 ## Simulation
 |  |
 | ------- |
